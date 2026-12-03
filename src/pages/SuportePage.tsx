@@ -111,8 +111,9 @@ export default function SuportePage() {
             "Reivindicar". Depois da conferência, o perfil passa a ser seu para editar.
           </Faq>
           <Faq question="Em quais cidades o Pratilera está disponível?">
-            Atendemos Belo Horizonte, Capim Branco, Confins, Funilândia, Lagoa Santa,
-            Matozinhos, Pedro Leopoldo, Prudente de Morais, São José da Lapa e
+            Atendemos Belo Horizonte, Caeté, Capim Branco, Confins, Funilândia, Lagoa Santa,
+            Matozinhos, Nova Lima, Pedro Leopoldo, Prudente de Morais, Sabará, Santa Luzia,
+            São José da Lapa, Sete Lagoas e
             Vespasiano (MG), e estamos sempre expandindo para novas cidades.
           </Faq>
           <Faq question="Como excluo minha conta?">

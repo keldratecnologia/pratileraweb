@@ -186,7 +186,7 @@ export default function HomePage() {
             <dl className="mt-11 flex justify-center lg:justify-start gap-10">
               {([
                 [1500, 'negócios e serviços', '+'],
-                [15, 'cidades', ''],
+                [16, 'cidades', ''],
                 [22, 'categorias', ''],
               ] as const).map(([n, r, prefixo]) => (
                 <div key={r}>
@@ -222,7 +222,7 @@ export default function HomePage() {
             Disponível em
           </p>
           <div className="flex items-center justify-center lg:justify-start gap-2 flex-wrap">
-            {['Belo Horizonte', 'Caeté', 'Capim Branco', 'Confins', 'Funilândia', 'Lagoa Santa', 'Matozinhos', 'Nova Lima', 'Pedro Leopoldo', 'Prudente de Morais', 'Sabará', 'Santa Luzia', 'São José da Lapa', 'Sete Lagoas', 'Vespasiano'].map((city) => (
+            {['Belo Horizonte', 'Caeté', 'Capim Branco', 'Confins', 'Divinópolis', 'Funilândia', 'Lagoa Santa', 'Matozinhos', 'Nova Lima', 'Pedro Leopoldo', 'Prudente de Morais', 'Sabará', 'Santa Luzia', 'São José da Lapa', 'Sete Lagoas', 'Vespasiano'].map((city) => (
               <span
                 key={city}
                 className="px-4 py-1.5 rounded-full text-sm font-semibold"
